@@ -19,10 +19,11 @@ package = {
         bundle_name = "@dsh-external/dsh-super-injector",
 
         versions = {
+            ["0.3.1"] = { commit = "cd66ba8f6dee198025dd887d3341e4e9843b9e04" },
             ["0.3.0"] = { commit = "10a0ff251803462ea10d7d5ca214d41c6e7945ad" },
             ["0.2.5"] = { commit = "d8986d6f482efee8714bdf80d106c91407b24c56" },
         },
-        latest = "0.3.0",
+        latest = "0.3.1",
 
         needs_build = false,
 

@@ -20,9 +20,10 @@ package = {
         bundle_name = "@dsh-external/dsh-sentinel",
 
         versions = {
+            ["0.3.0"] = { commit = "7998f604949c248f393cc065ac9bbaf9f5d5edfb" },
             ["0.2.1"] = { commit = "35884673abb10ae3d19f4c0275987502d84bc1f5" },
         },
-        latest = "0.2.1",
+        latest = "0.3.0",
 
         needs_build = false,
 

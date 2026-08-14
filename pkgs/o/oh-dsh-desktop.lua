@@ -20,9 +20,10 @@ package = {
         bundle_name = "@oh-dsh/desktop",
 
         versions = {
+            ["0.1.3"] = { commit = "b42f79ccfa7e0253773c48807823ff0f6c5513d7" },
             ["0.1.2"] = { commit = "f20581ca3b944f792d8ab7e2b49053c3cb2f68c1" },
         },
-        latest = "0.1.2",
+        latest = "0.1.3",
 
         needs_build = false,
 

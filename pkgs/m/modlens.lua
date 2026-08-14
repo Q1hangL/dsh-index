@@ -20,10 +20,11 @@ package = {
         bundle_name = "@liustack/modlens",
 
         versions = {
+            ["3.12.1"] = { commit = "a82f60369455b7d1a446a76ba282a394acb0c5aa" },
             ["3.11.0"] = { commit = "5faff399c64fb5979e60c0a52e1e212dbdab1a31" },
             ["3.9.1"] = { commit = "56045a985692ec5663e5757361e6c180648e6f04" },
         },
-        latest = "3.11.0",
+        latest = "3.12.1",
 
         needs_build = false,
 

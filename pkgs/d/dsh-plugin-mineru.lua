@@ -19,9 +19,10 @@ package = {
         bundle_name = "@huanlin/dsh-plugin-mineru",
 
         versions = {
+            ["0.2.2"] = { commit = "aec54815ac97288c679e727f4ee5358ab621e8ad" },
             ["0.2.0"] = { commit = "edfab2bf0b7a1083beeaef90947d1096a31ca84b" },
         },
-        latest = "0.2.0",
+        latest = "0.2.2",
 
         needs_build = true,
 
